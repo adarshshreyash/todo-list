@@ -1,3 +1,8 @@
+A quick hand-freshener project built in about half an hour to brush up on React.js / Next.js basics.
+## Tech Used
+- Next.js / React.js
+- Typescript, HTML, CSS
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
